@@ -6,7 +6,7 @@
   ### Planet-Scale, Client-Side Neural Computer Vision & Real-Time Object Localization Suite
   
   [![Production Build](https://img.shields.io/badge/Build-Passing-10b981.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/blacksrj531/ewarn_vision_sphere/actions)
-  [![Client Compute](https://img.shields.io/badge/Compute-100%25_In-App&Browser-6366f1.svg?style=for-the-badge&logo=webassembly&logoColor=white)](https://github.com/blacksrj531/ewarn_vision_sphere)
+  [![Client Compute](https://img.shields.io/badge/Compute-100%25_In-Browser-6366f1.svg?style=for-the-badge&logo=webassembly&logoColor=white)](https://github.com/blacksrj531/ewarn_vision_sphere)
   [![Cloud Cost](https://img.shields.io/badge/Inference_Cost-%240.00-10b981.svg?style=for-the-badge)](https://github.com/blacksrj531/ewarn_vision_sphere)
   [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
