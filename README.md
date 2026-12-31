@@ -7,7 +7,6 @@
   
   [![Production Build](https://img.shields.io/badge/Build-Passing-10b981.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/blacksrj531/ewarn_vision_sphere/actions)
   [![Cloud Cost](https://img.shields.io/badge/Inference_Cost-%240.00-10b981.svg?style=for-the-badge)](https://github.com/blacksrj531/ewarn_vision_sphere)
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
   **[🌐 Experience Live Demo (Only for object Detection)](https://blacksrj531.github.io/ewarn_vision_sphere/)** • **[Report Architecture Vulnerability](https://github.com/blacksrj531/ewarn_vision_sphere/issues)**
 
