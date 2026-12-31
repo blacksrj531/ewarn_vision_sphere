@@ -3,7 +3,7 @@
   <img src="public/ewarn-logo.png" alt="eWARN Vision Sphere Logo" width="220" />
 
   # eWARN Vision Sphere
-  ### Planet-Scale, Client-Side Neural Computer Vision & Real-Time Object Localization Suite
+  ### Planet-Scale, Face Recognition, Client-Side Neural Computer Vision & Real-Time Object Localization Suite
   
   [![Production Build](https://img.shields.io/badge/Build-Passing-10b981.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/blacksrj531/ewarn_vision_sphere/actions)
   [![Cloud Cost](https://img.shields.io/badge/Inference_Cost-%240.00-10b981.svg?style=for-the-badge)](https://github.com/blacksrj531/ewarn_vision_sphere)
